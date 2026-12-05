@@ -5,8 +5,8 @@
 # The DMG URL and asset name must match scripts/build_release.sh exactly.
 #
 cask "kaname" do
-  version "2.3.6"
-  sha256 "7ea271ebe6575ea8aa9094a7e45b775436d093353c455416bc63118bb8728861"
+  version "2.3.7"
+  sha256 "87dc3e96ee874af9013a3a8280c0ab25725a32ed71938056783556a8d8c5e41d"
 
   url "https://github.com/suliveevil/kaname/releases/download/v#{version}/Kaname-#{version}.dmg"
   name "Kaname"
@@ -48,9 +48,12 @@ cask "kaname" do
     after each upgrade.
   EOS
 
+  # The signing passphrase in ~/.config/kaname is deliberately absent: it belongs to the
+  # local build keychain, and deleting it would leave that keychain unusable.
   zap trash: [
     "~/Library/Application Support/Kaname",
     "~/Library/Caches/com.suliveevil.kaname",
+    "~/Library/Logs/com.suliveevil.kaname",
     "~/Library/Preferences/com.suliveevil.kaname.plist",
     "~/Library/Saved Application State/com.suliveevil.kaname.savedState",
   ]
