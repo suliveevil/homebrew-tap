@@ -5,8 +5,8 @@
 # The DMG URL and asset name must match scripts/build_release.sh exactly.
 #
 cask "kaname" do
-  version "2.3.7"
-  sha256 "87dc3e96ee874af9013a3a8280c0ab25725a32ed71938056783556a8d8c5e41d"
+  version "2.3.8"
+  sha256 "f1a0d07997e30b437a204c73a50c14595a38cd347339e98cae1238396500711d"
 
   url "https://github.com/suliveevil/kaname/releases/download/v#{version}/Kaname-#{version}.dmg"
   name "Kaname"
